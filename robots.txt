@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://adrian-grady.github.io/sitemap.xml
+Sitemap: https://adriangrady.com/sitemap.xml
