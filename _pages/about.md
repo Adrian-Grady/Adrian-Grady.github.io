@@ -6,10 +6,9 @@ subtitle: Computer Science Graduate &middot; Carthage College (Dec 2025)
 
 profile:
   align: right
-  image: prof_pic.jpg # replace assets/img/prof_pic.jpg with your own headshot
+  image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Replace this photo in <code>assets/img/prof_pic.jpg</code></p>
+  more_info:
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
