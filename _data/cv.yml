@@ -1,0 +1,23 @@
+cv:
+  name: Adrian Grady
+  label: Computer Science Graduate
+  location: ""
+  image: ""
+  summary: Computer Science graduate from Carthage College (December 2025).
+
+  social_networks:
+    - network: GitHub
+      username: Adrian-Grady
+
+  sections:
+    Education:
+      - institution: Carthage College
+        area: Computer Science
+        studyType: B.A. / B.S.
+        end_date: 2025-12
+
+    Skills:
+      - name: Languages
+        keywords: "C#, Python, C++, Java, HTML, CSS, JavaScript"
+      - name: Data & Backend
+        keywords: "Data analysis, SQL, NoSQL, APIs"

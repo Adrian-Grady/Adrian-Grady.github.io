@@ -1,0 +1,8 @@
+github_users:
+  - Adrian-Grady
+
+repo_description_lines_max: 2
+
+github_repos:
+  # Add repositories you'd like to showcase, e.g.:
+  # - Adrian-Grady/your-project-repo
