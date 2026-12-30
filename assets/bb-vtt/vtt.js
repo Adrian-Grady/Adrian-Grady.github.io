@@ -570,13 +570,19 @@
         ctx.strokeStyle = t.kind === "pc" ? "#e0f2fe" : "#0f172a";
         ctx.stroke();
 
-        // Initials
-        const label = t.name
+        // Initials (strip symbols like # and parentheses for crisp badges)
+        const parts = t.name
+          .replace(/[()#]/g, " ")
+          .replace(/-/g, " ")
+          .trim()
           .split(/\s+/)
-          .map((w) => w[0])
-          .join("")
-          .slice(0, 3)
-          .toUpperCase();
+          .filter(Boolean);
+        let label = "U";
+        if (parts.length === 1) {
+          label = parts[0].slice(0, 2).toUpperCase();
+        } else if (parts.length >= 2) {
+          label = (parts[0][0] + parts[1][0]).toUpperCase();
+        }
         ctx.fillStyle = "#ffffff";
         ctx.font = `bold ${Math.round(radius * 0.62)}px system-ui, sans-serif`;
         ctx.textAlign = "center";
@@ -738,6 +744,7 @@
         `;
         logEl.appendChild(div);
       }
+      logEl.scrollTop = 0;
     }
 
     function escapeHtml(s) {
