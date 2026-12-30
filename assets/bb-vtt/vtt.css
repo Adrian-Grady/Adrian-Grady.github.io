@@ -1,4 +1,5 @@
-.bbvtt-shell {
+.bbvtt-shell,
+.bbvtt-modal-backdrop {
   --vtt-bg: var(--global-bg-color, #ffffff);
   --vtt-panel: var(--global-card-bg-color, #f8f9fa);
   --vtt-border: var(--global-divider-color, #d4d8dd);
@@ -8,7 +9,9 @@
   --vtt-danger: #dc2626;
   --vtt-warn: #d97706;
   --vtt-ok: #16a34a;
+}
 
+.bbvtt-shell {
   width: min(1240px, calc(100vw - 2rem));
   margin-left: 50%;
   transform: translateX(-50%);
@@ -18,8 +21,10 @@
   font-size: 0.88rem;
 }
 
-html[data-theme="dark"] .bbvtt-shell {
-  --vtt-panel: rgba(255, 255, 255, 0.045);
+html[data-theme="dark"] .bbvtt-shell,
+html[data-theme="dark"] .bbvtt-modal-backdrop {
+  --vtt-bg: #1c1c1d;
+  --vtt-panel: #252527;
   --vtt-border: rgba(255, 255, 255, 0.14);
 }
 
@@ -77,6 +82,13 @@ html[data-theme="dark"] .bbvtt-shell {
   background: var(--vtt-accent);
   border-color: var(--vtt-accent);
   color: #fff;
+}
+
+.bbvtt-btn.active:hover:not(:disabled) {
+  background: var(--vtt-accent);
+  border-color: var(--vtt-accent);
+  color: #fff;
+  filter: brightness(1.08);
 }
 
 .bbvtt-btn.danger:hover:not(:disabled) {
