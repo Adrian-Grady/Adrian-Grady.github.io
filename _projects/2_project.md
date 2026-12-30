@@ -10,7 +10,9 @@ permalink: /projects/bb-vtt/
 
 <link rel="stylesheet" href="{{ '/assets/bb-vtt/vtt.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
-An interactive **Tier 1 (local / GM-screen) Virtual Tabletop prototype** for [**Blades & Blasters**](https://github.com/blades-and-blasters/blades-and-blasters.github.io), a sci-fi tabletop RPG I've been developing. It runs 100% client-side with zero backend — small scene state auto-saves to `localStorage` (`bb.vtt.v1`) while uploaded battlemap images persist as binary `Blob`s in **IndexedDB** (`bb-vtt-maps`).
+An interactive **Tier 1 (local / GM-screen) Virtual Tabletop prototype** for [**Blades & Blasters**](https://blades-and-blasters.github.io/), a sci-fi tabletop RPG I've been developing. It runs 100% client-side with zero backend — small scene state auto-saves to `localStorage` (`bb.vtt.v1`) while uploaded battlemap images persist as binary `Blob`s in **IndexedDB** (`bb-vtt-maps`).
+
+**Links:** [Blades & Blasters Rulebook & Tools](https://blades-and-blasters.github.io/) &middot; [GitHub Repository](https://github.com/blades-and-blasters/blades-and-blasters.github.io)
 
 <div data-bbvtt></div>
 
