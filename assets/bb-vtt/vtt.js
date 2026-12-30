@@ -1533,6 +1533,12 @@
     root.querySelector('[data-action="close-modal"]').addEventListener("click", () => {
       spawnModal.hidden = true;
     });
+    spawnModal.addEventListener("click", (e) => {
+      if (e.target === spawnModal) spawnModal.hidden = true;
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !spawnModal.hidden) spawnModal.hidden = true;
+    });
     spawnFactionEl.addEventListener("change", renderSpawnList);
 
     root.querySelector('[data-action="spawn-confirm"]').addEventListener("click", () => {
