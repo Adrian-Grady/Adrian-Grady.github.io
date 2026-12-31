@@ -12,7 +12,7 @@ permalink: /projects/bb-vtt/
 
 An interactive **Tier 1 (local / GM-screen) Virtual Tabletop prototype** for [**Blades & Blasters**](https://blades-and-blasters.github.io/), a sci-fi tabletop RPG I've been developing. It runs 100% client-side with zero backend — small scene state auto-saves to `localStorage` (`bb.vtt.v1`) while uploaded battlemap images persist as binary `Blob`s in **IndexedDB** (`bb-vtt-maps`).
 
-**Links:** [Blades & Blasters Rulebook & Tools](https://blades-and-blasters.github.io/) &middot; [GitHub Repository](https://github.com/blades-and-blasters/blades-and-blasters.github.io)
+**Links:** [Blades & Blasters Rulebook & Tools](https://blades-and-blasters.github.io/) &middot; [Website Repo](https://github.com/blades-and-blasters/blades-and-blasters.github.io) &middot; [Combat Lab Repo](https://github.com/Adrian-Grady/Blades_and_blaster_combat_lab)
 
 <div data-bbvtt></div>
 
